@@ -10,8 +10,9 @@ Projet final du Bootcamp Data Scientist GoMyCode – **Mustapha Ismail**
 Estimer le taux d'intérêt d'un prêt à partir du profil de l'emprunteur, avec un modèle de régression.
 
 ## Données
-Prêts Lending Club (Kaggle) : 396 030 prêts et 27 variables, de 2007 à 2016.
-Les données ne sont pas incluses dans ce dépôt (100 Mo). Source : Source : [Lending Club Loan Data sur Kaggle](https://www.kaggle.com/datasets/sahilnbajaj/lending-club-loan-data)
+Prêts Lending Club (Kaggle) : 396 030 prêts et 27 variables, de 2007 à 2016. Les données ne sont pas incluses dans ce dépôt (100 Mo).
+
+Source : [Lending Club Loan Data sur Kaggle](https://www.kaggle.com/datasets/sahilnbajaj/lending-club-loan-data)
 
 ## Démarche
 
