@@ -3,6 +3,7 @@
 Projet final du Bootcamp Data Scientist GoMyCode – **Mustapha Ismail**
 
 🔗 **Application en ligne :** https://prediction-taux-interet.streamlit.app/
+
 🎬 **Vidéo de démonstration :** [Voir la démo](https://drive.google.com/file/d/1gRpLtpfq-2vepz0gM_Xm9d-_85SQGrLz/view?usp=sharing)
 
 ## Objectif
