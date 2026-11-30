@@ -9,7 +9,7 @@ Estimer le taux d'intérêt d'un prêt à partir du profil de l'emprunteur, avec
 
 ## Données
 Prêts Lending Club (Kaggle) : 396 030 prêts et 27 variables, de 2007 à 2016.
-Les données ne sont pas incluses dans ce dépôt (100 Mo). Source : LIEN_KAGGLE : (https://www.kaggle.com/datasets/sahilnbajaj/lending-club-loan-data?select=lending_club_loan_two.csv)
+Les données ne sont pas incluses dans ce dépôt (100 Mo). Source : Source : [Lending Club Loan Data sur Kaggle](https://www.kaggle.com/datasets/sahilnbajaj/lending-club-loan-data)
 
 ## Démarche
 
